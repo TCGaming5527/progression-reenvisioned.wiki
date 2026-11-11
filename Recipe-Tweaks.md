@@ -1,5 +1,3 @@
-### Progression Re-Envisioned offers QOL changes such as these recipe changes
-
 Chains are now made with two ingots in a stick formation, giving you eight chains
 
 Lanterns are now made with one ingot and one torch, giving you four lanterns (Regular and Soul variants)
