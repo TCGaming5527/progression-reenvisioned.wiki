@@ -24,6 +24,10 @@ Gold Ore drops Raw Gold instead of gold nuggets
 
 Hanging roots now drop sticks
 
+Concrete can be made from Concrete powder and a water bucket
+
+Mud can be made from dirt and a water bucket
+
 ### World Gen Changes
 
 Ancient Debris spawn more frequently
