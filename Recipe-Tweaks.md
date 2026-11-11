@@ -11,6 +11,7 @@ Furnaces, Blast Furnaces, Smokers, and Grindstones recipe are now more accurate 
 * Blast Furnaces are now made with polished deepslate, smooth stone, and coal
 * Smokers are now made with logs, stone, and coal
 * Grindstones are now made with logs, planks, and stone (not the slab)
+
 Diamond Gear is now crafted in the smithing table with a basic upgrade template, a diamond, and a piece of iron gear
 Recovery Compass is now made in the smithing table with a basic upgrade template, an echo shard, and a compass
 Netherite Gear is now made in the induction furnace with an advanced upgrade template, a netherite ingot, and a piece of diamond gear
