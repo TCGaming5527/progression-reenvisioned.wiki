@@ -10,6 +10,26 @@ Most of the armor trims have been moved into fishing
 
 ### QOL features
 
+Rotten Flesh can be turned into Leather via Campfire, Furnace, and Smoker
+
+Charcoal can be made on a campfire
+
+You can now craft sticks into planks and planks into logs
+
+Cobblestone, Stone, and Cobbled Deepslate can now be put onto a campfire to get Stone, Smooth Stone, and Deepslate respectfully 
+
+Compasses now show your current coordinates, with the lodestone compass showing where its pointing to, and the recovery compass showing your most recent death
+
+Gold Ore drops Raw Gold instead of gold nuggets
+
+Hanging roots now drop sticks
+
 ### World Gen Changes
 
+Ancient Debris spawn more frequently
+
+Gold ore spawns higher up and more frequently deeper down
+
 ### Removals
+
+Stone tools have been removed in favor of using your wooden tools longer
