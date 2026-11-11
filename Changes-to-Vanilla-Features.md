@@ -30,6 +30,7 @@ Mud can be made from dirt and a water bucket
 
 ### World Gen Changes
 
+
 Ancient Debris spawn more frequently
 
 Gold ore spawns higher up and more frequently deeper down
