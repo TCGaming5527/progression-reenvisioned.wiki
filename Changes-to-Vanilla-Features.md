@@ -2,9 +2,7 @@
 
 Fishing now has temperature dependant loot tables, so depending on if its warm, temperate, or cold, you will likely find some new things
 
-
 ***
-
 
 ### Archeology
 
@@ -38,13 +36,15 @@ Gold Gear have 10x their normal durability
 
 ***
 
-### Name Changes
+### Name and Texture Changes
 
 Netherite Scrap has been renamed to Ancient Scrap
 
-Flint and Steel has been renamed to Fire Striker
+Flint and Steel has been renamed to Fire Striker and have a new texture to match
 
 Netherite Upgrade Templates have been renamed to Advanced Upgrade Templates
+
+Eyes of Ender have a new texture
 
 ***
 
