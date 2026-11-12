@@ -8,6 +8,8 @@ Ancient Debris, Ancient Scrap, Advanced Upgrade Templates, and Netherite Ingots 
 
 ### Medium Additions
 
+Basic Upgrade Templates spawn inside ancient city and mineshaft chests, which are now required to go from tier one to tier two
+
 
 
 ***
