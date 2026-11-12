@@ -28,6 +28,8 @@ Concrete can be made from Concrete powder and a water bucket
 
 Mud can be made from dirt and a water bucket
 
+Gold Gear have 10x their normal durability
+
 ### World Gen Changes
 
 
@@ -38,3 +40,5 @@ Gold ore spawns higher up and more frequently deeper down
 ### Removals
 
 Stone tools have been removed in favor of using your wooden tools longer
+
+Baby Zombies have been removed as they take away from the game imo
