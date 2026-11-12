@@ -2,11 +2,17 @@
 
 Fishing now has temperature dependant loot tables, so depending on if its warm, temperate, or cold, you will likely find some new things
 
+
+***
+
+
 ### Archeology
 
 A new item has been thrown into the Trail Ruins
 
 Most of the armor trims have been moved into fishing
+
+***
 
 ### QOL features
 
@@ -30,15 +36,20 @@ Mud can be made from dirt and a water bucket
 
 Gold Gear have 10x their normal durability
 
-### World Gen Changes
+***
 
+### World Gen Changes
 
 Ancient Debris spawn more frequently
 
 Gold ore spawns higher up and more frequently deeper down
+
+***
 
 ### Removals
 
 Stone tools have been removed in favor of using your wooden tools longer
 
 Baby Zombies have been removed as they take away from the game imo
+
+***
