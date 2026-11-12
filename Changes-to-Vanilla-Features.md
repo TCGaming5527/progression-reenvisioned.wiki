@@ -38,11 +38,23 @@ Gold Gear have 10x their normal durability
 
 ***
 
+### Name Changes
+
+Netherite Scrap has been renamed to Ancient Scrap
+
+Flint and Steel has been renamed to Fire Striker
+
+Netherite Upgrade Templates have been renamed to Advanced Upgrade Templates
+
+***
+
 ### World Gen Changes
 
 Ancient Debris spawn more frequently
 
 Gold ore spawns higher up and more frequently deeper down
+
+Ancient Debris, Ancient Scrap, Advanced Upgrade Templates, and Netherite Ingots are now more common in bastion treasure chests
 
 ***
 
