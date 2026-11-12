@@ -4,6 +4,8 @@ Ancient Debris, Ancient Scrap, Advanced Upgrade Templates, and Netherite Ingots 
 
 Activating a Nether Portal now requires a Fire Aspect Fire Striker, possible with books and the enchanting table
 
+Compasses now show your current coordinates, with the lodestone compass showing where its pointing to, and the recovery compass showing your most recent death
+
 ***
 
 ### Medium Additions
