@@ -22,8 +22,6 @@ You can now craft sticks into planks and planks into logs
 
 Cobblestone, Stone, and Cobbled Deepslate can now be put onto a campfire to get Stone, Smooth Stone, and Deepslate respectfully 
 
-Compasses now show your current coordinates, with the lodestone compass showing where its pointing to, and the recovery compass showing your most recent death
-
 Gold Ore drops Raw Gold instead of gold nuggets
 
 Hanging roots now drop sticks
