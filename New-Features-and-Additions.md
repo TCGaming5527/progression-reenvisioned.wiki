@@ -19,11 +19,17 @@ Beacons have a new beacon effect, God's Grace, which gives survival friendly cre
 New Relic System, these relics stay in your inventory after death
 
 Mace
+
 Trident
+
 Recovery Compass
+
 Tier 3 Spears
+
 Alumnabrass Brush
+
 Old Clock
+
 Transender
 
 
