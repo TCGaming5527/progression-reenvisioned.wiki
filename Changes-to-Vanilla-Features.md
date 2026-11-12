@@ -28,11 +28,15 @@ Gold Ore drops Raw Gold instead of gold nuggets
 
 Hanging roots now drop sticks
 
+Flint can now be gotten from crafting cobblestone or gravel together in a stick formation
+
 Concrete can be made from Concrete powder and a water bucket
 
 Mud can be made from dirt and a water bucket
 
 Gold Gear have 10x their normal durability
+
+Gold Tools are now able to mine what Iron Tools can
 
 ***
 
