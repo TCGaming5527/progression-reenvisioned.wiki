@@ -34,6 +34,7 @@ Recovery Compass
 
 Tier 3 Spears
 - All Tier Three spears are similar to vanilla spears with the exception of its readied state, with it lasting forever but the damage output being significantly weaker
+- They are made inside the induction furnace with a trident, one tier three ingot of your choice, and an advanced upgrade template
 - The Propulsion Enchantment is very similar to Lunge with it being much stronger and omni directional, it only draining 1 1/2 hunger bars, and using it with the elytra (this feature will be nerfed a fair bit to make rockets still worth getting) 
 - there is tech with slime blocks, ill say that much
 
