@@ -16,7 +16,7 @@ Furnaces, Blast Furnaces, Smokers, and Grindstones recipe are now more accurate 
 > * Smokers are now made with logs, stone, and coal
 > * Grindstones are now made with logs, planks, and stone (not the slab)
 
-Diamond Gear is now crafted in the smithing table with a basic upgrade template, a diamond, and a piece of iron gear
+Diamond Gear can now be crafted in the smithing table with a basic upgrade template, a diamond, and a piece of iron gear. the original recipe is still there
 
 Recovery Compass is now made in the smithing table with a basic upgrade template, an echo shard, and a compass
 
