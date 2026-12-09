@@ -1,10 +1,93 @@
-### Fishing
+## Fishing
 
 Fishing now has temperature dependant loot tables, so depending on if its warm, temperate, or cold, you will likely find some new things
 
+Fishing Loot table (currently not compatible with biome mods, let me know what compat you want and ill add it)
+
+### Warm
+Fish
+- Tropical Fish (75% Weight)
+- Pufferfish (25% Weight)
+
+Treasure
+- Old Clock (16.7% Weight)
+- Enchanted book (16.7% Weight)
+- Fishing Rod (16.7% Weight)
+- Nautilus Shell (16.7% Weight)
+- Shaper Armor Trim (16.7% Weight) [Remove from trail ruins loot table]
+- Water Breathing Potion(16.7% Weight) 
+
+Junk
+- Cocoa Beans (17% Weight)
+- Bamboo (10% Weight)
+- Bow (2% Weight)
+- Leather (10% Weight)
+- Leather Helmet (10% Weight)
+- Rotten Flesh (10% Weight)
+- Stick (5% Weight)
+- String (5% Weight)
+- Mundane Potion (10% Weight)
+- Gunpowder (10% Weight)
+- Turtle Scute (1% Weight)
+- Tripwire Hook (10% Weight)
+
+### Temprate
+Fish
+- Raw Cod (75% Weight)
+- Pufferfish (25% Weight)
+
+Treasure
+- Old Clock (16.7% Weight)
+- Enchanted book (16.7% Weight)
+- Fishing Rod (16.7% Weight)
+- Saddle (16.7% Weight)
+- Host Armor Trim (16.7% Weight) [Remove from trail ruins loot table]
+- Bottle o’ Enchanting (16.7% Weight)
+
+Junk
+- Lily Pad (17% Weight)
+- Bowl (10% Weight)
+- Bow (2% Weight)
+- Leather (10% Weight)
+- Leather Chestplate (10% Weight)
+- Rotten Flesh (10% Weight)
+- Stick (5% Weight)
+- String (5% Weight)
+- Awkward Potion (10% Weight)
+- Bone (10% Weight)
+- Ink Sac (1% Weight)
+- Target Block (10% Weight)
+
+### Cold
+Fish
+- Raw Salmon (75% Weight)
+- Pufferfish (25% Weight)
+
+Treasure
+- Old Clock (16.7% Weight)
+- Enchanted book (16.7% Weight)
+- Fishing Rod (16.7% Weight)
+- Name Tag (16.7% Weight)
+- Raiser Armor Trim (16.7% Weight) [Remove from trail ruins loot table]
+- Phantom Membrane (16.7% Weight)
+
+Junk
+- Sweet Berries (17% Weight)
+- Snow Ball (10% Weight)
+- Bow (2% Weight)
+- Leather (10% Weight)
+- Leather Boots (10% Weight)
+- Rotten Flesh (10% Weight)
+- Stick (5% Weight)
+- Wool (5% Weight)
+- Thick Potion (10% Weight)
+- Ice Block (10% Weight)
+- Glow Ink Sac (1% Weight)
+- Noteblock (10% Weight)
+
 ***
 
-### Archeology
+## Archeology
 
 A new item has been thrown into the Trail Ruins
 
@@ -12,7 +95,7 @@ Most of the armor trims have been moved into fishing
 
 ***
 
-### QOL features
+## QOL features
 
 Rotten Flesh can be turned into Leather via Campfire, Furnace, and Smoker
 
@@ -38,7 +121,7 @@ Gold Tools are now able to mine what Iron Tools can
 
 ***
 
-### Name and Texture Changes
+## Name and Texture Changes
 
 Netherite Scrap has been renamed to Ancient Scrap
 
@@ -50,7 +133,7 @@ Eyes of Ender have a new texture
 
 ***
 
-### World Gen Changes
+## World Gen Changes
 
 Ancient Debris spawn more frequently
 
@@ -60,7 +143,7 @@ Ancient Debris, Ancient Scrap, Advanced Upgrade Templates, and Netherite Ingots 
 
 ***
 
-### Removals
+## Removals
 
 Stone tools have been removed in favor of using your wooden tools longer
 
