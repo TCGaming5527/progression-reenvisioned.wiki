@@ -68,46 +68,46 @@ here is the loot table
 Basic Inputs (Rotten Flesh, Spider Eyes, String, Bones, Slime Balls, Armadillo scute, Ender Pearls, Blaze Rods, Blaze Powder, Poisonous Potatoes, Gunpowder, Dripstone, Sticks, Saplings, Resin, Resin Bricks, Nether Bricks, Bricks, Disc Fragments)
 
 Common Loot Outputs
-    Log/Plank Variants
-    Stone Variants
-    Scaffolding
-    Dirt Variants
-    Prismarine
-    Coal
-    Copper
-    Baked Potatoes
-    Bread
-    Apples
+- Log/Plank Variants
+- Stone Variants
+- Scaffolding
+- Dirt Variants
+- Prismarine
+- Coal
+- Copper
+- Baked Potatoes
+- Bread
+- Apples
     
 Rare Loot Outputs (25%)
-    Iron Ingot
-    Gold Ingot
-    Redstone Dust
-    Lapis lazuli
-    Copper Blocks
-    Coal Blocks
-    Steak
-    Golden Carrots
+- Iron Ingot
+- Gold Ingot
+- Redstone Dust
+- Lapis lazuli
+- Copper Blocks
+- Coal Blocks
+- Steak
+- Golden Carrots
 
 Advanced Inputs (Mobs Heads, Nautilus Shells, Heart of the Sea, Turtle scute, Banner Patterns, Music Discs, Armor Trims, Upgrade Templates, Pottery Sherds)
 
 Common loot outputs
-    Diamonds
-    Name tags
-    Enchanted Book
-    Wind Charge
-    Iron Blocks
-    Suspicious Stew
-    Golden Apples
-    Firework Rockets (Boosts 1, 2, and 3)
-    Enchanted Iron, Copper, and Gold Gear (tools, weapons, and armor)
+- Diamonds
+- Name tags
+- Enchanted Book
+- Wind Charge
+- Iron Blocks
+- Suspicious Stew
+- Golden Apples
+- Firework Rockets (Boosts 1, 2, and 3)
+- Enchanted Iron, Copper, and Gold Gear (tools, weapons, and armor)
 
 Rare Loot Outputs(15%)
-    Diamond Block
-    Netherite Scrap
-    Brass Ingot
-    Rose Gold Ingot
-    Diamond, Rose Gold, and Brass Gear (tools, weapons, and armor)
+- Diamond Block
+- Netherite Scrap
+- Brass Ingot
+- Rose Gold Ingot
+- Diamond, Rose Gold, and Brass Gear (tools, weapons, and armor)
 
 
 ***
