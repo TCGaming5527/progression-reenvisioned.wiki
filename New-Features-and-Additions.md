@@ -47,10 +47,12 @@ Old Clock
 - Allows you to rewind your current position in space while using it to save yourself from deadly situations
 - Gives a large boost after rewinding for about 20 seconds in whichever direction it was going to move
 - Continues the momentum after a rewind
+- Found via fishing anywhere
 
 Transender
 - Give you one controlled teleport that recharges after 20 seconds, be careful where you aim though, as it goes though and into blocks
 - It can lock onto ANY entity, harm it, and shorten its cooldown afterwards
+- found inside the recycler (for now)
 
 Branching Gear sets
 - Copper to Turtle
